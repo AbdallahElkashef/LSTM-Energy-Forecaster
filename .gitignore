@@ -1,0 +1,9 @@
+# Ignore datasets and frozen pipelines
+data/raw/*.csv
+data/processed/*.pkl
+data/processed/*.pt
+
+# Ignore Python caches
+__pycache__/
+*.pyc
+*.ipynb_checkpoints
